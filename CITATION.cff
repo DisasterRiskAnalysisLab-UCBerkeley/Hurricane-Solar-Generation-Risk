@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Hurricane-Solar-Generation-Risk: probabilistic framework for solar generation during hurricanes"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/DisasterRiskAnalysisLab-UCBerkeley/Hurricane-Solar-Generation-Risk"
+authors:
+  - family-names: Ceferino
+    given-names: Luis
+    affiliation: "University of California, Berkeley"
+keywords:
+  - solar energy
+  - hurricanes
+  - energy resilience
+  - hurricane risk
+preferred-citation:
+  type: article
+  title: "Hurricane risk of solar generation in the United States"
+  authors:
+    - family-names: Ceferino
+      given-names: Luis
+    - family-names: Lin
+      given-names: Ning
+  journal: "Natural Hazards Review"
+  volume: 24
+  issue: 4
+  start: "04023029"
+  year: 2023
+  doi: "10.1061/NHREFO.NHENG-1764"
